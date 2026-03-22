@@ -1,13 +1,6 @@
-### Gabriel Forster Rocha
+### Gabriel Rocha
 
-Ajudando pessoas e empresas com software de qualidade.<br>
-Fundador [galvi.tech](https://galvi.tech)
-
----
-*en-us*
-
-Helping people and companies by delivering good software.<br>
-Founder [galvi.tech](https://galvi.tech)
+Coding with vibe, not vibe coding!
 
 ```bash
 echo $ABOUT_ME
