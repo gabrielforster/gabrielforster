@@ -1,7 +1,5 @@
 ### Gabriel Rocha
 
-Coding with vibe, not vibe coding!
-
 ```console
 $ cat ~/.about_me
 name       Gabriel Rocha
